@@ -164,7 +164,7 @@ export default function Hero() {
               fontSize: 12, fontWeight: 500, letterSpacing: '0.1em',
               textTransform: 'uppercase', color: 'var(--text-tertiary)'
             }}>
-              UX Strategy · 2018–2024
+              UX Strategy · 2024-2026
             </span>
           </div>
 
@@ -191,7 +191,7 @@ export default function Hero() {
             marginBottom: 40,
             maxWidth: 560,
           }}>
-            Six years of declining membership. A $450M revenue drop. One research-driven
+            Six years of declining membership. A $250M revenue drop. One research-driven
             intervention that changed the trajectory of a global wellness company.
           </p>
 
