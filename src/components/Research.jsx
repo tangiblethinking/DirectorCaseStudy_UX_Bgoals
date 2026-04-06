@@ -6,7 +6,7 @@ const QUANT_SOURCES = [
   { icon: 'speed', label: 'Mixpanel', detail: 'Event-level behavioral data, feature adoption, session paths' },
   { icon: 'bar_chart', label: 'BI Reporting', detail: 'Revenue, membership tier counts, subscription cohort analysis' },
   { icon: 'thermostat', label: 'Behavioral Heatmaps', detail: 'Click density, scroll depth, rage clicks across key flows' },
-  { icon: 'funnel', label: 'Funnel Analytics', detail: 'Drop-off rates through signup, cart, and checkout flows' },
+  { icon: 'filter_alt', label: 'Funnel Analytics', detail: 'Drop-off rates through signup, cart, and checkout flows' },
 ]
 
 const QUAL_METHODS = [
