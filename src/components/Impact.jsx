@@ -62,8 +62,8 @@ export default function Impact() {
             icon="groups" delay={200}
           />
           <MetricCard
-            value={450} prefix="$" unit="M" label="Revenue Recovered"
-            sub="From $350M trough toward $800M"
+            value={45} prefix="$" unit="M" label="Revenue Recovered"
+            sub="From $300M trough toward $600M"
             icon="trending_up" delay={300}
           />
         </div>
@@ -80,7 +80,7 @@ export default function Impact() {
           <div style={{ flex: 1, minWidth: 200 }}>
             <div style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--text-tertiary)', marginBottom: 8 }}>Before</div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-              <div style={{ fontSize: 32, fontWeight: 300, color: '#c0392b' }}>$350M</div>
+              <div style={{ fontSize: 32, fontWeight: 300, color: '#c0392b' }}>$300M</div>
               <div style={{ fontSize: 13, color: 'var(--text-secondary)', lineHeight: 1.4 }}>Revenue floor after<br />6 years of decline</div>
             </div>
           </div>
@@ -93,7 +93,7 @@ export default function Impact() {
             fontSize: 13, fontWeight: 600,
           }}>
             <span className="material-symbols-rounded" style={{ fontSize: 18 }}>arrow_forward</span>
-            UX-Led Intervention
+            Product Focused/UX-Led Intervention
           </div>
           <div style={{ flex: 1, minWidth: 200, textAlign: 'right' }}>
             <div style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--text-tertiary)', marginBottom: 8 }}>After Phase 1</div>
