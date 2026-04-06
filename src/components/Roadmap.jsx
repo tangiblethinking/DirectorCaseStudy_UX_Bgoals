@@ -93,42 +93,7 @@ export default function Roadmap() {
           ))}
         </div>
 
-        {/* Leadership closing */}
-        <div className="reveal" style={{
-          marginTop: 64,
-          padding: '40px 40px',
-          background: 'linear-gradient(135deg, var(--teal-50) 0%, var(--blue-50) 100%)',
-          border: '1px solid var(--teal-100)',
-          borderRadius: 20,
-          position: 'relative', overflow: 'hidden',
-        }}>
-          <div style={{
-            position: 'absolute', top: -20, right: -20,
-            width: 120, height: 120, borderRadius: '50%',
-            background: 'var(--teal-100)', opacity: 0.5,
-          }} />
-          <div style={{ position: 'relative', maxWidth: 640 }}>
-            <span className="material-symbols-rounded" style={{ fontSize: 32, color: 'var(--teal-400)', marginBottom: 16, display: 'block' }}>format_quote</span>
-            <p style={{ fontFamily: 'var(--font-serif)', fontSize: 'clamp(17px, 2vw, 22px)', color: 'var(--text-primary)', lineHeight: 1.6, marginBottom: 24, fontStyle: 'italic' }}>
-              This initiative demonstrated how a senior IC operating at a strategic level can influence
-              organizational outcomes beyond traditional design responsibilities — repositioning UX as a
-              driver of business stabilization and future growth.
-            </p>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-              <div style={{
-                width: 44, height: 44, borderRadius: '50%',
-                background: 'linear-gradient(135deg, var(--teal-400), var(--blue-400))',
-                display: 'flex', alignItems: 'center', justifyContent: 'center',
-                color: 'white', fontSize: 15, fontWeight: 600, flexShrink: 0,
-              }}>CK</div>
-              <div>
-                <div style={{ fontSize: 14, fontWeight: 600, color: 'var(--text-primary)' }}>Christopher Kaye</div>
-                <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>Principal Product Designer · Senior IC Leadership</div>
               </div>
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
   )
 }
