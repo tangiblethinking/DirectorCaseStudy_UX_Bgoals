@@ -24,7 +24,7 @@ export default function Footer() {
             </div>
             <div>
               <div style={{ fontSize: 14, fontWeight: 600 }}>UX Strategy Case Study</div>
-              <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.45)', marginTop: 2 }}>2018 – 2024</div>
+              <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.45)', marginTop: 2 }}>2024 – 2026</div>
             </div>
           </div>
 
@@ -56,7 +56,7 @@ export default function Footer() {
             }}>CK</div>
             <div>
               <div style={{ fontSize: 13, fontWeight: 600 }}>Christopher Kaye</div>
-              <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.45)' }}>Principal Product Designer · Senior IC Leadership</div>
+              <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.45)' }}>Principal Product Designer</div>
             </div>
           </div>
           <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.3)' }}>
