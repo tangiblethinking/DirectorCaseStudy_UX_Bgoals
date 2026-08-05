@@ -232,7 +232,7 @@ export default function Hero() {
               color: 'white', fontSize: 14, fontWeight: 600, flexShrink: 0,
             }}>CK</div>
             <div>
-              <div style={{ fontSize: 14, fontWeight: 600, color: 'var(--text-primary)' }}>Christopher Kaye</div>
+              <div style={{ fontSize: 14, fontWeight: 600, color: 'var(--text-primary)' }}>Christopher Kenreigh</div>
               <div style={{ fontSize: 12, color: 'var(--text-tertiary)' }}>Principal Product Designer · Senior IC Leadership</div>
             </div>
           </div>
