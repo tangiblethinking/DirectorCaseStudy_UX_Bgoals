@@ -55,7 +55,7 @@ export default function Footer() {
               fontSize: 13, fontWeight: 600, color: 'white', flexShrink: 0,
             }}>CK</div>
             <div>
-              <div style={{ fontSize: 13, fontWeight: 600 }}>Christopher Kaye</div>
+              <div style={{ fontSize: 13, fontWeight: 600 }}>Christopher Kenreigh</div>
               <div style={{ fontSize: 11, color: 'rgba(255,255,255,0.45)' }}>Principal Product Designer</div>
             </div>
           </div>
